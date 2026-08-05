@@ -3,6 +3,8 @@ on:
   push:
     branches:
       - 'demo-branch'
+    paths-ignore:
+      - 'README.md'
 jobs:
   devSecOps:
     runs-on: ubuntu-latest
