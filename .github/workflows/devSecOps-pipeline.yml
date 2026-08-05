@@ -2,7 +2,7 @@ name: devSecOps-pipeline
 on: 
   push:
     branches:
-      - 'demo-branch'
+      - 'main'
     paths-ignore:
       - 'README.md'
 jobs:
